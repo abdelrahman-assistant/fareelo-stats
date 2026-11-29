@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "platforms": {
   "tiktok": {
    "name": "TikTok",
@@ -12,7 +12,7 @@
    "name": "YouTube",
    "handle": "@Fareelo_0",
    "followers": 0,
-   "views": 297,
+   "views": 376,
    "engagement": 1
   },
   "instagram": {
@@ -51,6 +51,21 @@
    "views": {
     "tiktok": 0,
     "youtube": 297,
+    "instagram": 30,
+    "facebook": 23
+   },
+   "interactions": {
+    "tiktok": 0,
+    "youtube": 1,
+    "instagram": 0,
+    "facebook": 0
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "views": {
+    "tiktok": 0,
+    "youtube": 376,
     "instagram": 30,
     "facebook": 23
    },

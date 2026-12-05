@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "platforms": {
   "tiktok": {
    "name": "TikTok",
@@ -12,7 +12,7 @@
    "name": "YouTube",
    "handle": "@Fareelo_0",
    "followers": 0,
-   "views": 449,
+   "views": 456,
    "engagement": 1
   },
   "instagram": {
@@ -26,7 +26,7 @@
    "name": "Facebook",
    "handle": "صفحة Fareelo",
    "followers": null,
-   "views": 303,
+   "views": 305,
    "engagement": 0
   }
  },
@@ -128,6 +128,21 @@
     "youtube": 449,
     "instagram": null,
     "facebook": 303
+   },
+   "interactions": {
+    "tiktok": 0,
+    "youtube": 1,
+    "instagram": null,
+    "facebook": 0
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "views": {
+    "tiktok": 0,
+    "youtube": 456,
+    "instagram": null,
+    "facebook": 305
    },
    "interactions": {
     "tiktok": 0,
